@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+*.sqlite*
+data/
+.DS_Store
+
+# Node / Vite
+node_modules/
+dist/
+*.log
+frontend/.env
+frontend/.vite/
+frontend/.DS_Store
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+
+# Misc
+*.ipynb_checkpoints

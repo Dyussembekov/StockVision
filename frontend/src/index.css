@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Тёмная тема по умолчанию */
+:root { color-scheme: dark; }
+
+/* Plotly — прозрачный фон, чтобы вписалось в тему */
+.js-plotly-plot, .plotly, .main-svg {
+  background: transparent !important;
+}
